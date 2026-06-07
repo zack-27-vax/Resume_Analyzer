@@ -1,0 +1,70 @@
+Name: Sarah Johnson
+
+Email: sarah.johnson@email.com
+
+Phone: +1 555 123 4567
+
+Location: Austin, Texas
+
+Professional Summary
+
+Data Analyst with 3 years of experience working with Python, SQL, Excel, and data visualization tools. Passionate about transforming raw data into actionable insights and improving business decisions.
+
+Work Experience
+
+Data Analyst
+TechVision Solutions
+2022 - Present
+
+- Built data cleaning pipelines using Python and Pandas.
+- Created reports and dashboards for management.
+- Worked with SQL databases and business intelligence tools.
+- Collaborated with engineering and marketing teams.
+
+Junior Data Analyst
+Smart Retail Inc.
+2020 - 2022
+
+- Analyzed customer purchasing trends.
+- Automated Excel reporting processes.
+- Assisted in customer sentiment analysis projects.
+- Prepared weekly performance reports.
+
+Education
+
+Bachelor of Science in Computer Science
+University of Texas
+2020
+
+Skills
+
+Python
+SQL
+Pandas
+Excel
+Power BI
+Data Analysis
+Machine Learning
+Natural Language Processing
+Git
+
+Certifications
+
+Google Data Analytics Certificate
+Microsoft Power BI Certification
+
+Projects
+
+Customer Review Analyzer
+- Built an NLP pipeline using spaCy and TextBlob.
+- Performed sentiment analysis on customer reviews.
+- Extracted organizations using Named Entity Recognition.
+
+Sales Dashboard
+- Built interactive Power BI dashboards.
+- Automated monthly reporting workflows.
+
+Languages
+
+English
+Spanish
