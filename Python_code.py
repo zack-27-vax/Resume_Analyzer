@@ -3,7 +3,7 @@ from collections import Counter
 
 nlp = spacy.load("en_core_web_sm")
 
-with open("Big_Projects/Big_Projects/Resume_ Analyzer/resume.txt", "r") as file:
+with open("resume.txt", "r") as file:
   text = file.read()
 
 doc = nlp(text)
